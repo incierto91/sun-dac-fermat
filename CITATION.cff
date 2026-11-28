@@ -23,3 +23,11 @@ references:
     authors:
       - family-names: Montiel
         given-names: Mauricio
+doi: 10.5281/zenodo.24634298
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24634298
+    description: Version v1.0
+  - type: doi
+    value: 10.5281/zenodo.24634297
+    description: Concept DOI (always resolves to the latest version)

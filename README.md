@@ -1,5 +1,7 @@
 # Fermat and Proth primes as obstructions to Sun's limit conjecture for $a^{k(k-1)/2}$ mod $m$
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634298.svg)](https://doi.org/10.5281/zenodo.24634298)
+
 **Result.** Let $s_a(n)$ be the least $m$ such that $a^{k(k-1)/2}$ ($1\le k\le n$) are pairwise incongruent mod $m$. Sun's conjecture $\lim s_a(n)/n=4$ for *every* $|a|>1$ would imply that there are only finitely many Fermat primes (take $a=\pm3$) and only finitely many primes $3\cdot2^e+1$ with $e\equiv1,2\pmod 4$ (take $a=\pm5$), the latter against the standard heuristics. This is conditional: it is **not** a disproof, since a limit cannot be refuted by finitely many $n$.
 
 Companion MathOverflow answer: <https://mathoverflow.net/a/518287> (to Sun's question [507271](https://mathoverflow.net/q/507271); OEIS [A392732](https://oeis.org/A392732), [A392775](https://oeis.org/A392775)). A 3-page write-up is in [`note.pdf`](note.pdf) / [`note.md`](note.md).
@@ -58,4 +60,4 @@ The computations, the Lean verification, the literature search and the first dra
 
 ## Author, license, citation
 
-Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/sun-dac-fermat>. Zenodo DOI: pending. Code: MIT. Text (README, note): CC BY 4.0. See `LICENSE`, `LICENSES/`, `CITATION.cff`.
+Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/sun-dac-fermat>. Zenodo: [https://doi.org/10.5281/zenodo.24634298](https://doi.org/10.5281/zenodo.24634298) (concept DOI [https://doi.org/10.5281/zenodo.24634297](https://doi.org/10.5281/zenodo.24634297)). Code: MIT. Text (README, note): CC BY 4.0. See `LICENSE`, `LICENSES/`, `CITATION.cff`.

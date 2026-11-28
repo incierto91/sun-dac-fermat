@@ -48,7 +48,7 @@ So (i) can only be a statement about $\limsup$ (or about $a$ for which neither f
 
 ## 5. Reproducibility
 
-Code, logs and Lean files: <https://github.com/incierto91/sun-dac-fermat> (Zenodo DOI: pending); `run_all.sh` rebuilds every number above with pinned tool versions in about ten CPU-minutes, and `run_lean.sh` checks the Lean part (no `sorry`, no `native_decide`; axioms `propext`, `Classical.choice`, `Quot.sound` for R and `propext` only for the numerical certificates). Companion MathOverflow answer: <https://mathoverflow.net/a/518287>.
+Code, logs and Lean files: <https://github.com/incierto91/sun-dac-fermat> (Zenodo DOI: [https://doi.org/10.5281/zenodo.24634298](https://doi.org/10.5281/zenodo.24634298); concept DOI: [https://doi.org/10.5281/zenodo.24634297](https://doi.org/10.5281/zenodo.24634297)); `run_all.sh` rebuilds every number above with pinned tool versions in about ten CPU-minutes, and `run_lean.sh` checks the Lean part (no `sorry`, no `native_decide`; axioms `propext`, `Classical.choice`, `Quot.sound` for R and `propext` only for the numerical certificates). Companion MathOverflow answer: <https://mathoverflow.net/a/518287>.
 
 ## 6. Related literature
 

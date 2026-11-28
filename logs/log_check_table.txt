@@ -1,0 +1,6 @@
+n=33: s_a(n)=97 for a in [5, -5, 7, 10]; ratio 2.93939  [dips == verify_pow == table]
+n=65: s_a(n)=193 for a in [5, -5, 10]; ratio 2.96923  [dips == verify_pow == table]
+n=65536: s_a(n)=65537 for a in [3, 5, -5, 7, 10]; ratio 1.00002  [dips == verify_pow == table]
+n=262144: s_a(n)=786433 for a in [5, -5, 10]; ratio 3.00000  [dips == verify_pow == table]
+dips and verify_pow agree on 29 common values
+TABLE OK

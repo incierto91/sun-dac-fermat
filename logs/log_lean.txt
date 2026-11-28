@@ -1,0 +1,10 @@
+⚠ [18291/18293] Replayed SunD
+⚠ [18292/18293] Ran SunD:irArts
+Build completed successfully (18293 jobs).
+'SunD.reduccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunD.D_5_33' depends on axioms: [propext]
+'SunD.D_5_65' depends on axioms: [propext]
+'SunD.D_3_16' depends on axioms: [propext]
+'SunD.D_7_33' depends on axioms: [propext]
+'SunD.D_5_256' depends on axioms: [propext]
+no sorry / native_decide / admit

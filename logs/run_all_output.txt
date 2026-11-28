@@ -1,0 +1,52 @@
+== versions
+gcc (Debian 14.2.0-19) 14.2.0
+Python 3.13.5
+gmpy2 2.3.2 sympy 1.14.0
+== OEIS b-files (A392732, A002253; used only for cross-checks)
+== build C
+== dips (exhaustive search over m <= 4.3 N + 1000, N = 262200)
+== verify_pow (independent implementation)
+== python checks
+F: mismatches for d<=20000: 0 []
+L (f(p-1), p<30000) violations: []
+L (true g_c(p), c=2..12, p<3000) violations: []
+P2 failures (c odd, |c|<=31, 3<=e<=14): []  edge cases at e=3: [(-25, 3, 2), (-17, 3, 2), (-9, 3, 2), (7, 3, 2), (15, 3, 2), (23, 3, 2), (31, 3, 2)]
+a<=4000 with 3*2^a+1 prime (BPSW): [1, 2, 5, 6, 8, 12, 18, 30, 36, 41, 66, 189, 201, 209, 276, 353, 408, 438, 534, 2208, 2816, 3168, 3189, 3912]
+matches OEIS A002253 for a<=4000: True
+Proth certificate, base 5 ((5/p)=-1): [1, 2, 5, 6, 18, 30, 41, 66, 189, 201, 209, 353, 438, 534, 3189] 15
+(5/p)=+1: [8, 12, 36, 276, 408, 2208, 2816, 3168, 3912]
+(5/p)=-1 iff a = 1,2 (mod 4): verified on all 24 primes
+c=-12: mismatches []
+c=-11: mismatches []
+c=-10: mismatches []
+c=-9: mismatches []
+c=-8: mismatches []
+c=-7: mismatches []
+c=-6: mismatches []
+c=-5: mismatches []
+c=-4: mismatches []
+c=-3: mismatches []
+c=-2: mismatches []
+c=2: mismatches []
+c=3: mismatches []
+c=4: mismatches []
+c=5: mismatches []
+c=6: mismatches []
+c=7: mismatches []
+c=8: mismatches []
+c=9: mismatches []
+c=10: mismatches []
+c=11: mismatches []
+c=12: mismatches []
+c=37: mismatches []
+c=-37: mismatches []
+c=117: mismatches []
+TOTAL mismatches: 0
+A392732 b-file vs dips, n<=10000: mismatches 0 []
+n=33: s_a(n)=97 for a in [5, -5, 7, 10]; ratio 2.93939  [dips == verify_pow == table]
+n=65: s_a(n)=193 for a in [5, -5, 10]; ratio 2.96923  [dips == verify_pow == table]
+n=65536: s_a(n)=65537 for a in [3, 5, -5, 7, 10]; ratio 1.00002  [dips == verify_pow == table]
+n=262144: s_a(n)=786433 for a in [5, -5, 10]; ratio 3.00000  [dips == verify_pow == table]
+dips and verify_pow agree on 29 common values
+TABLE OK
+ALL CHECKS PASSED

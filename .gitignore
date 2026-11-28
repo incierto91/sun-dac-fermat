@@ -1,0 +1,7 @@
+.venv/
+build/
+data/
+build_note/note.html
+lean/.lake/
+lean/lake-build*
+__pycache__/

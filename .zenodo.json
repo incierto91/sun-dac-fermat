@@ -1,0 +1,18 @@
+{
+  "title": "Fermat and Proth primes as obstructions to Sun's limit conjecture for a^{k(k-1)/2} modulo m",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>Let s_a(n) be the least m such that a^{k(k-1)/2}, 1&le;k&le;n, are pairwise incongruent mod m. Sun's conjecture lim s_a(n)/n = 4 for every |a|&gt;1 would imply that there are only finitely many Fermat primes (a = &plusmn;3) and only finitely many primes 3&middot;2^e+1 with e &equiv; 1,2 (mod 4) (a = &plusmn;5), the latter against standard heuristics. This is a conditional statement, not a disproof. The deposit contains a short note, exact computations with two independent C implementations, Python cross-checks, and Lean 4/Mathlib certificates. Companion MathOverflow answer: https://mathoverflow.net/a/518287. AI-use statement: computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.</p>",
+  "creators": [
+    {"name": "Montiel, Mauricio", "orcid": "0009-0007-3344-6243"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["discriminator", "Fermat primes", "Proth primes", "multiplicative order", "Lean 4", "number theory"],
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://mathoverflow.net/a/518287", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://mathoverflow.net/q/507271", "relation": "references", "scheme": "url"},
+    {"identifier": "https://oeis.org/A392732", "relation": "references", "scheme": "url"}
+  ]
+}

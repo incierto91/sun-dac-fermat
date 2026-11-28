@@ -58,4 +58,4 @@ The computations, the Lean verification, the literature search and the first dra
 
 ## Author, license, citation
 
-Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Code: MIT. Text (README, note): CC BY 4.0. See `LICENSE`, `LICENSES/`, `CITATION.cff`.
+Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/sun-dac-fermat>. Zenodo DOI: pending. Code: MIT. Text (README, note): CC BY 4.0. See `LICENSE`, `LICENSES/`, `CITATION.cff`.

@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Montiel
     given-names: Mauricio
+    affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0007-3344-6243"
 abstract: >-
   Sun's conjecture that the least modulus separating a^{k(k-1)/2} (k=1..n) satisfies
@@ -31,3 +32,16 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24634297
     description: Concept DOI (always resolves to the latest version)
+preferred-citation:
+  type: article
+  title: "Fermat and Proth primes as obstructions to Sun's limit conjecture for a^{k(k-1)/2} modulo m"
+  authors:
+    - family-names: Montiel
+      given-names: Mauricio
+      affiliation: "Independent researcher"
+      orcid: "https://orcid.org/0009-0007-3344-6243"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24634298
+  notes: "Preprint"
